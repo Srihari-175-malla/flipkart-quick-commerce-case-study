@@ -94,8 +94,8 @@ flipkart-quick-commerce-case-stud/
 
 ```bash
 # 1. Clone repository & enter directory
-git clone <your-repo-url>
-cd flipkart-quick-commerce-case-stud
+git clone https://github.com/Srihari-175-malla/flipkart-quick-commerce-case-study.git
+cd flipkart-quick-commerce-case-study
 
 # 2. (Optional) Create and activate virtual environment
 python -m venv .venv
