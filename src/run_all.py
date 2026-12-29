@@ -56,10 +56,10 @@ def print_executive_summary() -> None:
         ),
         (
             "Stage 1A (12 Staples)",
-            "Portfolio Cycle Cost",
-            f"₹{s1['portfolio_staples_current_cycle_cost_inr']:,.0f}/yr",
-            f"₹{s1['portfolio_staples_optimal_cycle_cost_inr']:,.0f}/yr",
-            f"−₹{s1['portfolio_staples_annual_cycle_saving_inr']:,.0f}/yr (−{s1['portfolio_staples_cycle_saving_pct']:.1f}%)",
+            "Net Saving (incl. SS)",
+            f"₹{s1['portfolio_staples_current_cycle_cost_inr']:,.0f}/yr (no SS)",
+            f"₹{s1['portfolio_staples_optimal_total_cost_incl_ss_inr']:,.0f}/yr (incl. ₹{s1['portfolio_staples_ss_holding_cost_inr']:,.0f} SS)",
+            f"−₹{s1['portfolio_staples_net_saving_incl_ss_inr']:,.0f}/yr (−{s1['portfolio_staples_net_saving_pct']:.1f}% net)",
         ),
         (
             "Stage 1B (SKU-13 Milk)",
@@ -132,7 +132,8 @@ def print_executive_summary() -> None:
     print(line)
     print(
         f"\nCombined Illustrative Annualized Impact (Network-Wide, 360 days/yr):\n"
-        f"  • Inventory Turnaround (12 Staples EOQ + 8 Perishables Clearance) : INR {s1['portfolio_staples_annual_cycle_saving_inr'] + s1['portfolio_perishables_annual_profit_gain_inr']:,.0f}/yr\n"
+        f"  • Inventory Turnaround (12 Staples net of SS + 8 Perishables)     : INR {s1['portfolio_staples_net_saving_incl_ss_inr'] + s1['portfolio_perishables_annual_profit_gain_inr']:,.0f}/yr\n"
+        f"    (Staples gross cycle saving INR {s1['portfolio_staples_annual_cycle_saving_inr']:,.0f}/yr minus INR {s1['portfolio_staples_ss_holding_cost_inr']:,.0f}/yr added SS holding cost)\n"
         f"  • Last-Mile CVRP Extrapolation ({p2['total_demand_orders']:,} orders/day vs. FIFO)       : INR {sf['annualized_network_saving_inr']:,.0f}/yr\n"
         f"  • Note: Stage 2 SLA optimization selects 3.0 km network (saves INR {s2['annualized_saving_30_vs_25_inr']:,.0f}/yr vs. 2.5 km SLA)."
     )

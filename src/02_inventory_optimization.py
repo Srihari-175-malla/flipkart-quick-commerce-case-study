@@ -293,14 +293,14 @@ def plot_eoq_tradeoff(sku_a_row: pd.Series, sku_a_res: pd.Series) -> Path:
         arrowprops=dict(arrowstyle="<->", color=FK_GREEN, lw=1.8),
     )
     ax.text(
-        q_cur + 95,
-        (cur_tot + opt_tot) / 2000 + 36,
-        f"−INR {saving:,.0f}/yr\n({saving_pct:.1f}% cycle cost cut)",
+        q_cur + 175,
+        (cur_tot + opt_tot) / 2000 + 38,
+        f"−INR {saving:,.0f}/yr cycle ({saving_pct:.1f}%)\nNet of SS hold: −INR {sku_a_res['net_saving_incl_ss_inr']:,.0f}/yr",
         color=FK_GREEN,
-        fontsize=9.2,
+        fontsize=8.5,
         fontweight="bold",
         va="center",
-        bbox=dict(boxstyle="round,pad=0.22", facecolor="white", edgecolor="none", alpha=0.88),
+        bbox=dict(boxstyle="round,pad=0.25", facecolor="white", edgecolor=FK_GREEN, lw=0.7, alpha=0.95),
     )
 
     ax.annotate(
@@ -546,6 +546,12 @@ def main() -> None:
         "portfolio_staples_cycle_saving_pct": round(
             float(staples_res["annual_cycle_saving_inr"].sum() / staples_res["current_cycle_cost_inr"].sum() * 100.0), 2
         ),
+        "portfolio_staples_ss_holding_cost_inr": round(float(staples_res["optimal_ss_holding_cost_inr"].sum()), 2),
+        "portfolio_staples_optimal_total_cost_incl_ss_inr": round(float(staples_res["optimal_total_cost_incl_ss_inr"].sum()), 2),
+        "portfolio_staples_net_saving_incl_ss_inr": round(float(staples_res["net_saving_incl_ss_inr"].sum()), 2),
+        "portfolio_staples_net_saving_pct": round(
+            float(staples_res["net_saving_incl_ss_inr"].sum() / staples_res["current_cycle_cost_inr"].sum() * 100.0), 2
+        ),
         "portfolio_staples_avg_current_csl_pct": round(float(staples_res["current_CSL_pct"].mean()), 1),
         "portfolio_staples_avg_target_csl_pct": round(float(staples_res["target_CSL_pct"].mean()), 1),
         "portfolio_perishables_daily_profit_gain_inr": round(float(perish_res["daily_profit_gain_inr"].sum()), 2),
@@ -584,7 +590,9 @@ def main() -> None:
         f"Overage Cost: INR {sku_b_res['exp_overage_cost_base_inr_day']:.0f} -> {sku_b_res['exp_overage_cost_opt_inr_day']:.0f}/d (-{sku_b_res['opt_overage_cost_cut_pct']:.1f}%) | "
         f"Profit +INR {sku_b_res['daily_profit_gain_inr']:.0f}/d (+INR {sku_b_res['annual_profit_gain_inr']:,.0f}/yr)"
     )
-    print(f"  - Portfolio   : 12 Staples save INR {summary['portfolio_staples_annual_cycle_saving_inr']:,.0f}/yr ({summary['portfolio_staples_cycle_saving_pct']:.1f}%) | "
+    print(f"  - Portfolio   : 12 Staples gross cycle save INR {summary['portfolio_staples_annual_cycle_saving_inr']:,.0f}/yr ({summary['portfolio_staples_cycle_saving_pct']:.1f}%) | "
+          f"SS hold INR {summary['portfolio_staples_ss_holding_cost_inr']:,.0f}/yr | "
+          f"Net save INR {summary['portfolio_staples_net_saving_incl_ss_inr']:,.0f}/yr ({summary['portfolio_staples_net_saving_pct']:.1f}%) | "
           f"8 Perishables add INR {summary['portfolio_perishables_annual_profit_gain_inr']:,.0f}/yr")
     print(f"  - Charts      : {chart1.name}, {chart2.name}")
 

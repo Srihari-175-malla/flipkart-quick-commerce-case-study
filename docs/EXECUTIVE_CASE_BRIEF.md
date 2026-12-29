@@ -33,8 +33,8 @@ Regional grocery & 10-minute quick-commerce operations face a classic three-fron
 
 | Turnaround Lever | Baseline | Optimized | Quantified Impact |
 | :--- | :--- | :--- | :--- |
-| **SKU-01 Rice (EOQ & ROP)** | `Q=1,000`, `ROP=800`, `₹225,000/yr`, `50%` CSL | `Q*=2,000`, `ROP=932`, `₹180,000/yr`, `95%` CSL | **`−₹45,000/yr` (−20.0%)** cycle cost; **+45 pp CSL** |
-| **12 Staples Portfolio (EOQ)** | `₹1,735,790/yr` cycle cost | `₹1,230,774/yr` cycle cost | **`−₹505,016/yr` (−29.1%)** |
+| **SKU-01 Rice (EOQ & ROP)** | `Q=1,000`, `ROP=800`, `₹225,000/yr`, `50%` CSL | `Q*=2,000`, `ROP=932`, `₹191,880/yr` *(incl. ₹11,880 SS)*, `95%` CSL | **`−₹33,120/yr` net (−14.7%)** *(−₹45,000 gross)*; **+45 pp CSL** |
+| **12 Staples Portfolio (Net of SS)** | `₹1,735,790/yr` *(no SS)* | `₹1,288,164/yr` *(incl. ₹57,390 SS)* | **`−₹447,626/yr` net (−25.8%)** *(−₹505,016 gross)* |
 | **SKU-13 Milk (8 PM Clearance)** | `CR=0.333`, `Q*=279`, `₹447/d` loss, `₹4,909/d` profit | `CR=0.571`, `Q*=310`, `₹380/d` loss, `₹5,313/d` profit | **`−15.0%` overage loss**; **`+₹145,367/yr`** profit |
 | **8 Perishables Portfolio** | `₹2,604/d` overage loss | `₹2,135/d` overage loss | **`−18.0%` overage loss**; **`+₹806,278/yr`** profit |
 | **Stage 2 Network (3.0 km SLA)** | `2.5 km`: 4 stores (`₹57,904/d`) | `3.0 km`: `DS-1,2,3,5` (`₹55,208/d`) | **`−₹970,610/yr`** vs. 2.5 km; `₹36.56/ord` |
@@ -42,7 +42,7 @@ Regional grocery & 10-minute quick-commerce operations face a classic three-fron
 | **Stage 3 CVRP (vs. Unbatched)** | `25 riders`, `74.8 km`, `₹80.89/ord` | `7 riders`, `33.1 km`, `₹28.47/ord` | **`−55.8%` dist, 18 riders saved, `−64.8%` cost/ord** |
 
 > **Illustrative Network-Wide Run-Rate:**  
-> Inventory optimization (`₹13.11L/yr` across 20 sampled SKUs) + Stage 3 CVRP extrapolated over `1,510 orders/day` (`₹83.99L/yr` vs. naive FIFO) unlocks **`₹97.10L/yr` (`~₹9.7M/yr`)** in simulated annualized benefit—before scaling across hundreds of additional SKUs or the Guntur feeder hubs.
+> Inventory optimization net of safety stock holding cost (`₹12.54L/yr` across 20 sampled SKUs: `₹4.48L/yr` net staples + `₹8.06L/yr` perishables) + Stage 3 CVRP extrapolated over `1,510 orders/day` (`₹83.99L/yr` vs. naive FIFO) unlocks **`₹96.53L/yr` (`~₹9.65M/yr`)** in simulated annualized benefit—before scaling across hundreds of additional SKUs or the Guntur feeder hubs.
 
 ## 5. Recommended 90-Day Rollout Roadmap
 1. **Days 1–30 (Quick Wins):** Deploy automated EOQ/ROP parameters in the Vijayawada FC ERP for top-50 staple SKUs and launch the app-based **8 PM Flash Clearance** for dairy/bakery/produce SKUs.

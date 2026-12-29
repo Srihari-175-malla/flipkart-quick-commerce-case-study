@@ -12,9 +12,9 @@ It combines classical inventory control (**EOQ, Safety Stock, ROP, Newsvendor**)
 
 | Stage | Metric | Baseline | Optimized | Impact |
 | :--- | :--- | :--- | :--- | :--- |
-| **Stage 1A — SKU-01 Rice** | EOQ & Annual Cycle Cost | `Q = 1,000` · ₹225,000/yr | `Q* = 2,000` · ₹180,000/yr | **−₹45,000/yr (−20.0%)** |
+| **Stage 1A — SKU-01 Rice** | EOQ & Annual Cost (Net of SS) | `Q = 1,000` · ₹225,000/yr | `Q* = 2,000` · ₹191,880/yr *(incl. ₹11,880 SS)* | **−₹33,120/yr net (−14.7%)** *(−₹45,000/yr gross cycle)* |
 | **Stage 1A — SKU-01 Rice** | Reorder Point & CSL | `ROP = 800` (50.0% CSL) | `ROP = 932` (`SS = 132`, 95.0% CSL) | **+45 pp service level** |
-| **Stage 1A — 12 Staples** | Portfolio Cycle Cost | ₹1,735,790/yr | ₹1,230,774/yr | **−₹505,016/yr (−29.1%)** |
+| **Stage 1A — 12 Staples** | Portfolio Cost (Net of SS) | ₹1,735,790/yr *(no SS)* | ₹1,288,164/yr *(incl. ₹57,390 SS)* | **−₹447,626/yr net (−25.8%)** *(−₹505,016/yr gross cycle)* |
 | **Stage 1B — SKU-13 Milk** | Newsvendor CR & `Q*` | `CR = 0.333` · `Q* = 279` | `CR = 0.571` · `Q* = 310` (₹25 @ 8 PM) | **SL 33.7% → 57.9%** |
 | **Stage 1B — SKU-13 Milk** | Daily Overage Loss & Profit | ₹447/d loss · ₹4,909/d profit | ₹380/d loss · ₹5,313/d profit | **−15.0% waste · +₹145,367/yr** |
 | **Stage 1B — 8 Perishables** | Portfolio Profit Uplift | ₹2,604/d overage loss | ₹2,135/d overage loss | **+₹806,278/yr** |
@@ -31,7 +31,7 @@ It combines classical inventory control (**EOQ, Safety Stock, ROP, Newsvendor**)
 ## Visual Walkthrough & Results
 
 ### Stage 1A — Staple Inventory Turnaround (EOQ + Safety Stock + ROP)
-For anchor **SKU-01 (5 kg Sona Masoori Rice)** (`D = 72,000/yr`, `μd = 200/d`, `σd = 40/d`, `L = 4 days`, `S = ₹2,500`, `H = ₹90/unit/yr`), doubling order quantity from `1,000` to optimal **`EOQ = 2,000`** cuts replenishment orders from `72` to `36/yr` and saves **₹45,000/yr (20.0%)** in cycle cost. Adding `SS = 132` (`ROP = 932`) costs ₹11,880/yr in holding cost—leaving a net ₹33,120/yr saving while raising Cycle Service Level from **50% to 95%**.
+For anchor **SKU-01 (5 kg Sona Masoori Rice)** (`D = 72,000/yr`, `μd = 200/d`, `σd = 40/d`, `L = 4 days`, `S = ₹2,500`, `H = ₹90/unit/yr`), doubling order quantity from `1,000` to optimal **`EOQ = 2,000`** cuts replenishment orders from `72` to `36/yr` and saves **₹45,000/yr (20.0%)** in gross cycle cost. Adding `SS = 132` (`ROP = 932`) costs ₹11,880/yr in holding cost—leaving a **net ₹33,120/yr saving (−14.7%)** while raising Cycle Service Level from **50% to 95%**. Across all **12 staples**, gross cycle savings of ₹505,016/yr minus ₹57,390/yr in added safety stock holding cost yield a **net saving of ₹447,626/yr (−25.8%)**.
 
 ![EOQ Cost Trade-Off — SKU-01 Rice](outputs/charts/01_eoq_cost_tradeoff.png)
 
