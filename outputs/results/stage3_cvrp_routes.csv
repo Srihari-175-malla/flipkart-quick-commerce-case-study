@@ -1,0 +1,16 @@
+policy,rider_id,num_orders,total_weight_kg,bag_utilization_pct,route_distance_km,stop_sequence
+Baseline_Random_FIFO,R1,4,10,71.4,10.309,DS-1 -> ORD-22 -> ORD-08 -> ORD-25 -> ORD-23 -> DS-1
+Baseline_Random_FIFO,R2,3,13,92.9,10.513,DS-1 -> ORD-06 -> ORD-21 -> ORD-01 -> DS-1
+Baseline_Random_FIFO,R3,4,12,85.7,8.679,DS-1 -> ORD-05 -> ORD-14 -> ORD-09 -> ORD-07 -> DS-1
+Baseline_Random_FIFO,R4,3,11,78.6,6.561,DS-1 -> ORD-15 -> ORD-20 -> ORD-17 -> DS-1
+Baseline_Random_FIFO,R5,2,10,71.4,2.766,DS-1 -> ORD-10 -> ORD-04 -> DS-1
+Baseline_Random_FIFO,R6,3,10,71.4,8.722,DS-1 -> ORD-03 -> ORD-24 -> ORD-02 -> DS-1
+Baseline_Random_FIFO,R7,3,12,85.7,7.385,DS-1 -> ORD-13 -> ORD-16 -> ORD-18 -> DS-1
+Baseline_Random_FIFO,R8,3,12,85.7,6.556,DS-1 -> ORD-12 -> ORD-11 -> ORD-19 -> DS-1
+Optimized_NN_2opt,R1,4,13,92.9,3.541,DS-1 -> ORD-25 -> ORD-13 -> ORD-07 -> ORD-19 -> DS-1
+Optimized_NN_2opt,R2,4,13,92.9,4.069,DS-1 -> ORD-15 -> ORD-21 -> ORD-09 -> ORD-14 -> DS-1
+Optimized_NN_2opt,R3,3,13,92.9,3.652,DS-1 -> ORD-04 -> ORD-10 -> ORD-22 -> DS-1
+Optimized_NN_2opt,R4,4,13,92.9,5.08,DS-1 -> ORD-16 -> ORD-05 -> ORD-11 -> ORD-17 -> DS-1
+Optimized_NN_2opt,R5,4,14,100.0,4.562,DS-1 -> ORD-02 -> ORD-20 -> ORD-08 -> ORD-03 -> DS-1
+Optimized_NN_2opt,R6,4,13,92.9,5.919,DS-1 -> ORD-18 -> ORD-24 -> ORD-12 -> ORD-23 -> DS-1
+Optimized_NN_2opt,R7,2,11,78.6,6.239,DS-1 -> ORD-01 -> ORD-06 -> DS-1

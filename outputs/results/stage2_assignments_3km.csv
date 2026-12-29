@@ -1,0 +1,13 @@
+store_id,zone_id,orders_assigned,distance_km,var_cost_inr,store_name,zone_name
+DS-1,CZ-01,190.0,0.316,751.04,Benz Circle Hub,Labbipet
+DS-1,CZ-02,150.0,1.0,1875.0,Benz Circle Hub,Moghalrajpuram
+DS-1,CZ-03,160.0,0.906,1811.08,Benz Circle Hub,Suryaraopet
+DS-1,CZ-10,105.0,2.608,3422.58,Benz Circle Hub,Madhura Nagar
+DS-2,CZ-04,125.0,1.118,1746.93,Patamata Hub,Auto Nagar
+DS-2,CZ-05,110.0,1.36,1870.2,Patamata Hub,Kanuru
+DS-2,CZ-06,105.0,1.334,1751.09,Patamata Hub,Currency Nagar
+DS-2,CZ-09,95.0,2.816,3344.03,Patamata Hub,Ramavarappadu
+DS-3,CZ-07,120.0,1.838,2757.72,Governorpet Hub,Bhavanipuram
+DS-3,CZ-08,130.0,1.131,1838.48,Governorpet Hub,One Town / Wynchpet
+DS-5,CZ-11,115.0,1.36,1955.21,Tadepalli Corridor Hub,Krishna Lanka
+DS-5,CZ-12,105.0,1.131,1484.92,Tadepalli Corridor Hub,Tadepalli (GNT Link)

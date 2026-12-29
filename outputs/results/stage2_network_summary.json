@@ -1,0 +1,85 @@
+{
+  "primary_sla_km": 3.0,
+  "primary_solution": {
+    "sla_radius_km": 3.0,
+    "status": "Optimal",
+    "open_stores_count": 4,
+    "open_stores": [
+      "DS-1",
+      "DS-2",
+      "DS-3",
+      "DS-5"
+    ],
+    "store_load": {
+      "DS-1": 605.0,
+      "DS-2": 435.0,
+      "DS-3": 250.0,
+      "DS-5": 220.0
+    },
+    "total_open_capacity": 2360,
+    "network_utilization_pct": 64.0,
+    "total_demand_orders": 1510,
+    "fixed_rent_inr_day": 30600.0,
+    "variable_delivery_inr_day": 24608.28,
+    "total_cost_inr_day": 55208.28,
+    "cost_per_order_inr": 36.56,
+    "avg_distance_km": 1.304,
+    "max_assigned_distance_km": 2.816
+  },
+  "busiest_open_store": {
+    "store_id": "DS-1",
+    "store_name": "Benz Circle Hub",
+    "x_km": 0.0,
+    "y_km": 0.0,
+    "orders_assigned": 605.0,
+    "capacity_orders_day": 740,
+    "utilization_pct": 81.8
+  },
+  "sla_sweep": [
+    {
+      "sla_radius_km": 2.5,
+      "status": "Optimal",
+      "open_stores_count": 4,
+      "open_stores": "DS-2, DS-3, DS-4, DS-5",
+      "total_open_capacity": 2100,
+      "network_utilization_pct": 71.9,
+      "fixed_rent_inr_day": 29200.0,
+      "variable_delivery_inr_day": 28704.42,
+      "total_cost_inr_day": 57904.42,
+      "cost_per_order_inr": 38.35,
+      "avg_distance_km": 1.521,
+      "max_assigned_distance_km": 2.309
+    },
+    {
+      "sla_radius_km": 3.0,
+      "status": "Optimal",
+      "open_stores_count": 4,
+      "open_stores": "DS-1, DS-2, DS-3, DS-5",
+      "total_open_capacity": 2360,
+      "network_utilization_pct": 64.0,
+      "fixed_rent_inr_day": 30600.0,
+      "variable_delivery_inr_day": 24608.28,
+      "total_cost_inr_day": 55208.28,
+      "cost_per_order_inr": 36.56,
+      "avg_distance_km": 1.304,
+      "max_assigned_distance_km": 2.816
+    },
+    {
+      "sla_radius_km": 4.0,
+      "status": "Optimal",
+      "open_stores_count": 3,
+      "open_stores": "DS-1, DS-2, DS-3",
+      "total_open_capacity": 1880,
+      "network_utilization_pct": 80.3,
+      "fixed_rent_inr_day": 24100.0,
+      "variable_delivery_inr_day": 29096.5,
+      "total_cost_inr_day": 53196.5,
+      "cost_per_order_inr": 35.23,
+      "avg_distance_km": 1.542,
+      "max_assigned_distance_km": 3.895
+    }
+  ],
+  "cost_delta_25_to_30_inr_day": 2696.14,
+  "cost_delta_30_to_40_inr_day": 2011.78,
+  "annualized_saving_30_vs_25_inr": 970610.4
+}

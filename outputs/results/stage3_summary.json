@@ -1,0 +1,67 @@
+{
+  "hub_store": {
+    "store_id": "DS-1",
+    "store_name": "Benz Circle Hub",
+    "x_km": 0.0,
+    "y_km": 0.0,
+    "orders_assigned": 605.0,
+    "capacity_orders_day": 740,
+    "utilization_pct": 81.8
+  },
+  "orders_in_batch": 25,
+  "total_weight_kg": 90,
+  "rider_capacity_kg": 14,
+  "fixed_cost_per_trip_inr": 45.0,
+  "var_cost_per_km_inr": 12.0,
+  "theoretical_min_riders": 7,
+  "unbatched_reference": {
+    "policy": "Unbatched (1 order/trip)",
+    "riders_used": 25,
+    "total_distance_km": 74.78,
+    "avg_distance_per_rider_km": 2.99,
+    "avg_bag_utilization_pct": 25.7,
+    "fixed_dispatch_cost_inr": 1125.0,
+    "variable_travel_cost_inr": 897.35,
+    "total_cost_inr": 2022.35,
+    "cost_per_order_inr": 80.89
+  },
+  "baseline_random_fifo": {
+    "policy": "Naive Random-FIFO Batched",
+    "riders_used": 8,
+    "total_distance_km": 61.49,
+    "avg_distance_per_rider_km": 7.69,
+    "avg_bag_utilization_pct": 80.4,
+    "fixed_dispatch_cost_inr": 360.0,
+    "variable_travel_cost_inr": 737.88,
+    "total_cost_inr": 1097.88,
+    "cost_per_order_inr": 43.92
+  },
+  "optimized_nn_2opt": {
+    "policy": "NN + 2-opt CVRP",
+    "riders_used": 7,
+    "total_distance_km": 33.06,
+    "avg_distance_per_rider_km": 4.72,
+    "avg_bag_utilization_pct": 91.8,
+    "fixed_dispatch_cost_inr": 315.0,
+    "variable_travel_cost_inr": 396.75,
+    "total_cost_inr": 711.75,
+    "cost_per_order_inr": 28.47
+  },
+  "savings_vs_fifo": {
+    "distance_saved_km": 28.43,
+    "distance_saved_pct": 46.2,
+    "riders_saved": 1,
+    "batch_cost_saved_inr": 386.13,
+    "cost_per_order_saved_inr": 15.45,
+    "cost_saved_pct": 35.2,
+    "annualized_hub_saving_inr": 3365010.0,
+    "annualized_network_saving_inr": 8398620.0
+  },
+  "savings_vs_unbatched": {
+    "distance_saved_km": 41.72,
+    "distance_saved_pct": 55.8,
+    "riders_saved": 18,
+    "cost_per_order_saved_inr": 52.42,
+    "cost_saved_pct": 64.8
+  }
+}

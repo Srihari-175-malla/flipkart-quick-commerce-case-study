@@ -1,0 +1,13 @@
+zone_id,zone_name,x_km,y_km,daily_demand_orders
+CZ-01,Labbipet,0.1,-0.3,190
+CZ-02,Moghalrajpuram,0.8,0.6,150
+CZ-03,Suryaraopet,-0.9,0.1,160
+CZ-04,Auto Nagar,3.5,-0.7,125
+CZ-05,Kanuru,3.2,-1.6,110
+CZ-06,Currency Nagar,2.1,0.8,105
+CZ-07,Bhavanipuram,-4.0,1.3,120
+CZ-08,One Town / Wynchpet,-3.1,-0.2,130
+CZ-09,Ramavarappadu,2.7,2.3,95
+CZ-10,Madhura Nagar,0.2,2.6,105
+CZ-11,Krishna Lanka,-0.3,-1.5,115
+CZ-12,Tadepalli (GNT Link),-1.9,-3.4,105

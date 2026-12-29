@@ -1,0 +1,6 @@
+store_id,store_name,area,x_km,y_km,capacity_orders_day,fixed_daily_rent_inr,var_cost_per_order_km_inr
+DS-1,Benz Circle Hub,Central Vijayawada,0.0,0.0,740,8200.0,12.5
+DS-2,Patamata Hub,East Vijayawada,2.4,-0.5,580,8300.0,12.5
+DS-3,Governorpet Hub,West-Central Vijayawada,-2.3,0.6,560,7600.0,12.5
+DS-4,Gunadala Hub,North-East Vijayawada,1.6,2.4,480,6800.0,12.5
+DS-5,Tadepalli Corridor Hub,NH-16 VJA-GNT Link,-1.1,-2.6,480,6500.0,12.5

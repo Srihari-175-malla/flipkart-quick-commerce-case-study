@@ -1,0 +1,4 @@
+sla_radius_km,status,open_stores_count,open_stores,total_open_capacity,network_utilization_pct,fixed_rent_inr_day,variable_delivery_inr_day,total_cost_inr_day,cost_per_order_inr,avg_distance_km,max_assigned_distance_km
+2.5,Optimal,4,"DS-2, DS-3, DS-4, DS-5",2100,71.9,29200.0,28704.42,57904.42,38.35,1.521,2.309
+3.0,Optimal,4,"DS-1, DS-2, DS-3, DS-5",2360,64.0,30600.0,24608.28,55208.28,36.56,1.304,2.816
+4.0,Optimal,3,"DS-1, DS-2, DS-3",1880,80.3,24100.0,29096.5,53196.5,35.23,1.542,3.895
